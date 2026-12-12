@@ -1,0 +1,935 @@
+{
+  "@schema": "ordo.manifest.v1",
+  "artifact_entries": [
+    {
+      "artifact_id": "ai-mihomo-mrs",
+      "behavior": "domain",
+      "bytes": 2451,
+      "cases": {
+        "device": "not_run",
+        "native_match": "passed",
+        "native_parse": "passed",
+        "semantic_corpus": "not_run"
+      },
+      "category_id": "ai",
+      "compiler_commit": "0f824381dc26e1f9c85c764da67755d4d059ed47",
+      "compiler_digest": "d89ad13a4b01f28af8c754604b163de31bc2ff844f2bdea1272d365061ab2b30",
+      "declared_versions": [
+        "v1.19.16"
+      ],
+      "format": "mrs",
+      "format_version": "1",
+      "rule_count": 227,
+      "sha256": "fb7a760e7a3ab1c43b7023904bcce613c896678ddbef87b7c9933ab0268c56e1",
+      "source_refs": [
+        {
+          "commit": "9841dd80a8f23c0281e7c8f1d568037694b3b40c",
+          "source_id": "v2fly"
+        }
+      ],
+      "status": "passed",
+      "target_id": "mihomo",
+      "url": "rulesets/mihomo/ai.mrs",
+      "validator": {
+        "kind": "native",
+        "name": "mihomo",
+        "version": "v1.19.16"
+      }
+    },
+    {
+      "artifact_id": "ai-mihomo-txt",
+      "behavior": "domain",
+      "bytes": 6934,
+      "cases": {
+        "device": "not_run",
+        "native_match": "passed",
+        "native_parse": "passed",
+        "semantic_corpus": "not_run"
+      },
+      "category_id": "ai",
+      "compiler_commit": "0f824381dc26e1f9c85c764da67755d4d059ed47",
+      "compiler_digest": "d89ad13a4b01f28af8c754604b163de31bc2ff844f2bdea1272d365061ab2b30",
+      "declared_versions": [
+        "v1.19.16"
+      ],
+      "format": "txt",
+      "format_version": "1",
+      "rule_count": 227,
+      "sha256": "c496371c0a3162e93e02972728ca85ab9e328a98d47eae4df11aff78f4dd7ca9",
+      "source_refs": [
+        {
+          "commit": "9841dd80a8f23c0281e7c8f1d568037694b3b40c",
+          "source_id": "v2fly"
+        }
+      ],
+      "status": "passed",
+      "target_id": "mihomo",
+      "url": "rulesets/mihomo/ai.txt",
+      "validator": {
+        "kind": "matcher",
+        "name": "classical_text",
+        "version": ""
+      }
+    },
+    {
+      "artifact_id": "ai-mihomo-yaml",
+      "behavior": "domain",
+      "bytes": 5322,
+      "cases": {
+        "device": "not_run",
+        "native_match": "passed",
+        "native_parse": "passed",
+        "semantic_corpus": "not_run"
+      },
+      "category_id": "ai",
+      "compiler_commit": "0f824381dc26e1f9c85c764da67755d4d059ed47",
+      "compiler_digest": "d89ad13a4b01f28af8c754604b163de31bc2ff844f2bdea1272d365061ab2b30",
+      "declared_versions": [
+        "v1.19.16"
+      ],
+      "format": "yaml",
+      "format_version": "1",
+      "rule_count": 227,
+      "sha256": "146d3a3c1a06cd33b4c719466a74449a20440f36e2152def66554c37cf4ee086",
+      "source_refs": [
+        {
+          "commit": "9841dd80a8f23c0281e7c8f1d568037694b3b40c",
+          "source_id": "v2fly"
+        }
+      ],
+      "status": "passed",
+      "target_id": "mihomo",
+      "url": "rulesets/mihomo/ai.yaml",
+      "validator": {
+        "kind": "native",
+        "name": "mihomo_domain_yaml",
+        "version": "v1.19.16"
+      }
+    },
+    {
+      "artifact_id": "ai-sing-box-json",
+      "behavior": "domain",
+      "bytes": 8773,
+      "cases": {
+        "device": "not_run",
+        "native_match": "passed",
+        "native_parse": "passed",
+        "semantic_corpus": "not_run"
+      },
+      "category_id": "ai",
+      "compiler_commit": "0f824381dc26e1f9c85c764da67755d4d059ed47",
+      "compiler_digest": "d89ad13a4b01f28af8c754604b163de31bc2ff844f2bdea1272d365061ab2b30",
+      "declared_versions": [
+        "1.13.0"
+      ],
+      "format": "json",
+      "format_version": "1",
+      "rule_count": 227,
+      "sha256": "33afe74dee7f57849c59bc59194629e74c7a6ace2edd4dd99e5909a5232dbc46",
+      "source_refs": [
+        {
+          "commit": "9841dd80a8f23c0281e7c8f1d568037694b3b40c",
+          "source_id": "v2fly"
+        }
+      ],
+      "source_schema_version": "4",
+      "status": "passed",
+      "target_id": "sing-box",
+      "url": "rulesets/sing-box/ai.json",
+      "validator": {
+        "kind": "native",
+        "name": "sing-box",
+        "version": "1.13.0"
+      }
+    },
+    {
+      "artifact_id": "ai-sing-box-srs",
+      "behavior": "domain",
+      "bytes": 2189,
+      "cases": {
+        "device": "not_run",
+        "native_match": "passed",
+        "native_parse": "passed",
+        "semantic_corpus": "not_run"
+      },
+      "category_id": "ai",
+      "compiler_commit": "0f824381dc26e1f9c85c764da67755d4d059ed47",
+      "compiler_digest": "d89ad13a4b01f28af8c754604b163de31bc2ff844f2bdea1272d365061ab2b30",
+      "declared_versions": [
+        "1.13.0"
+      ],
+      "format": "srs",
+      "format_version": "1",
+      "rule_count": 227,
+      "sha256": "caa7c037afa8032b53f0536e4bd56b06f6430a34c4b7f3d944433347e3b73207",
+      "source_refs": [
+        {
+          "commit": "9841dd80a8f23c0281e7c8f1d568037694b3b40c",
+          "source_id": "v2fly"
+        }
+      ],
+      "source_schema_version": "4",
+      "status": "passed",
+      "target_id": "sing-box",
+      "url": "rulesets/sing-box/ai.srs",
+      "validator": {
+        "kind": "native",
+        "name": "sing-box",
+        "version": "1.13.0"
+      }
+    },
+    {
+      "artifact_id": "developer-mihomo-mrs",
+      "behavior": "domain",
+      "bytes": 890,
+      "cases": {
+        "device": "not_run",
+        "native_match": "passed",
+        "native_parse": "passed",
+        "semantic_corpus": "not_run"
+      },
+      "category_id": "developer",
+      "compiler_commit": "0f824381dc26e1f9c85c764da67755d4d059ed47",
+      "compiler_digest": "c2b0809c0b1c364a0d44da0d1b55946841e5b6f2bffad397f82f5418e499f2d2",
+      "declared_versions": [
+        "v1.19.16"
+      ],
+      "format": "mrs",
+      "format_version": "1",
+      "rule_count": 66,
+      "sha256": "a15bd2cdd84db2ebcdca1ae3041265f90172445ebd6c07a6eb3118e5929e5fac",
+      "source_refs": [
+        {
+          "commit": "9841dd80a8f23c0281e7c8f1d568037694b3b40c",
+          "source_id": "v2fly"
+        }
+      ],
+      "status": "passed",
+      "target_id": "mihomo",
+      "url": "rulesets/mihomo/developer.mrs",
+      "validator": {
+        "kind": "native",
+        "name": "mihomo",
+        "version": "v1.19.16"
+      }
+    },
+    {
+      "artifact_id": "developer-mihomo-txt",
+      "behavior": "domain",
+      "bytes": 2621,
+      "cases": {
+        "device": "not_run",
+        "native_match": "passed",
+        "native_parse": "passed",
+        "semantic_corpus": "not_run"
+      },
+      "category_id": "developer",
+      "compiler_commit": "0f824381dc26e1f9c85c764da67755d4d059ed47",
+      "compiler_digest": "c2b0809c0b1c364a0d44da0d1b55946841e5b6f2bffad397f82f5418e499f2d2",
+      "declared_versions": [
+        "v1.19.16"
+      ],
+      "format": "txt",
+      "format_version": "1",
+      "rule_count": 66,
+      "sha256": "dad439a302276b6265dc98e96ee6f7b47686180139573cf6ee963f43162b2e9b",
+      "source_refs": [
+        {
+          "commit": "9841dd80a8f23c0281e7c8f1d568037694b3b40c",
+          "source_id": "v2fly"
+        }
+      ],
+      "status": "passed",
+      "target_id": "mihomo",
+      "url": "rulesets/mihomo/developer.txt",
+      "validator": {
+        "kind": "matcher",
+        "name": "classical_text",
+        "version": ""
+      }
+    },
+    {
+      "artifact_id": "developer-mihomo-yaml",
+      "behavior": "domain",
+      "bytes": 2267,
+      "cases": {
+        "device": "not_run",
+        "native_match": "passed",
+        "native_parse": "passed",
+        "semantic_corpus": "not_run"
+      },
+      "category_id": "developer",
+      "compiler_commit": "0f824381dc26e1f9c85c764da67755d4d059ed47",
+      "compiler_digest": "c2b0809c0b1c364a0d44da0d1b55946841e5b6f2bffad397f82f5418e499f2d2",
+      "declared_versions": [
+        "v1.19.16"
+      ],
+      "format": "yaml",
+      "format_version": "1",
+      "rule_count": 66,
+      "sha256": "1330978246d0a3aad8b25cd1babdf9f2853ae2432b385bb6ee79f6cba0e1cfeb",
+      "source_refs": [
+        {
+          "commit": "9841dd80a8f23c0281e7c8f1d568037694b3b40c",
+          "source_id": "v2fly"
+        }
+      ],
+      "status": "passed",
+      "target_id": "mihomo",
+      "url": "rulesets/mihomo/developer.yaml",
+      "validator": {
+        "kind": "native",
+        "name": "mihomo_domain_yaml",
+        "version": "v1.19.16"
+      }
+    },
+    {
+      "artifact_id": "developer-sing-box-json",
+      "behavior": "domain",
+      "bytes": 3172,
+      "cases": {
+        "device": "not_run",
+        "native_match": "passed",
+        "native_parse": "passed",
+        "semantic_corpus": "not_run"
+      },
+      "category_id": "developer",
+      "compiler_commit": "0f824381dc26e1f9c85c764da67755d4d059ed47",
+      "compiler_digest": "c2b0809c0b1c364a0d44da0d1b55946841e5b6f2bffad397f82f5418e499f2d2",
+      "declared_versions": [
+        "1.13.0"
+      ],
+      "format": "json",
+      "format_version": "1",
+      "rule_count": 66,
+      "sha256": "2080cd301074f5dd2b06f1a78b5652f05c8e6e772286a7780949a8f92eff5b69",
+      "source_refs": [
+        {
+          "commit": "9841dd80a8f23c0281e7c8f1d568037694b3b40c",
+          "source_id": "v2fly"
+        }
+      ],
+      "source_schema_version": "4",
+      "status": "passed",
+      "target_id": "sing-box",
+      "url": "rulesets/sing-box/developer.json",
+      "validator": {
+        "kind": "native",
+        "name": "sing-box",
+        "version": "1.13.0"
+      }
+    },
+    {
+      "artifact_id": "developer-sing-box-srs",
+      "behavior": "domain",
+      "bytes": 813,
+      "cases": {
+        "device": "not_run",
+        "native_match": "passed",
+        "native_parse": "passed",
+        "semantic_corpus": "not_run"
+      },
+      "category_id": "developer",
+      "compiler_commit": "0f824381dc26e1f9c85c764da67755d4d059ed47",
+      "compiler_digest": "c2b0809c0b1c364a0d44da0d1b55946841e5b6f2bffad397f82f5418e499f2d2",
+      "declared_versions": [
+        "1.13.0"
+      ],
+      "format": "srs",
+      "format_version": "1",
+      "rule_count": 66,
+      "sha256": "6ab450144dbe29ac263781160175523f16e4062c9e5881cc644385725262793b",
+      "source_refs": [
+        {
+          "commit": "9841dd80a8f23c0281e7c8f1d568037694b3b40c",
+          "source_id": "v2fly"
+        }
+      ],
+      "source_schema_version": "4",
+      "status": "passed",
+      "target_id": "sing-box",
+      "url": "rulesets/sing-box/developer.srs",
+      "validator": {
+        "kind": "native",
+        "name": "sing-box",
+        "version": "1.13.0"
+      }
+    },
+    {
+      "artifact_id": "gaming-mihomo-mrs",
+      "behavior": "domain",
+      "bytes": 889,
+      "cases": {
+        "device": "not_run",
+        "native_match": "passed",
+        "native_parse": "passed",
+        "semantic_corpus": "not_run"
+      },
+      "category_id": "gaming",
+      "compiler_commit": "0f824381dc26e1f9c85c764da67755d4d059ed47",
+      "compiler_digest": "5253540deaf530a70136f49b6df373327573a1633cef9d8886f510b6a312e593",
+      "declared_versions": [
+        "v1.19.16"
+      ],
+      "format": "mrs",
+      "format_version": "1",
+      "rule_count": 61,
+      "sha256": "edfe30eb85f9e6b2b480b0a251bf4f72ace6a1b0d63aff584cb8f69698c7ee48",
+      "source_refs": [
+        {
+          "commit": "9841dd80a8f23c0281e7c8f1d568037694b3b40c",
+          "source_id": "v2fly"
+        }
+      ],
+      "status": "passed",
+      "target_id": "mihomo",
+      "url": "rulesets/mihomo/gaming.mrs",
+      "validator": {
+        "kind": "native",
+        "name": "mihomo",
+        "version": "v1.19.16"
+      }
+    },
+    {
+      "artifact_id": "gaming-mihomo-txt",
+      "behavior": "domain",
+      "bytes": 2024,
+      "cases": {
+        "device": "not_run",
+        "native_match": "passed",
+        "native_parse": "passed",
+        "semantic_corpus": "not_run"
+      },
+      "category_id": "gaming",
+      "compiler_commit": "0f824381dc26e1f9c85c764da67755d4d059ed47",
+      "compiler_digest": "5253540deaf530a70136f49b6df373327573a1633cef9d8886f510b6a312e593",
+      "declared_versions": [
+        "v1.19.16"
+      ],
+      "format": "txt",
+      "format_version": "1",
+      "rule_count": 61,
+      "sha256": "cedce81e4540d1dda9d11c90f3d65d5b8b505b98bd2f4221b95480056950079e",
+      "source_refs": [
+        {
+          "commit": "9841dd80a8f23c0281e7c8f1d568037694b3b40c",
+          "source_id": "v2fly"
+        }
+      ],
+      "status": "passed",
+      "target_id": "mihomo",
+      "url": "rulesets/mihomo/gaming.txt",
+      "validator": {
+        "kind": "matcher",
+        "name": "classical_text",
+        "version": ""
+      }
+    },
+    {
+      "artifact_id": "gaming-mihomo-yaml",
+      "behavior": "domain",
+      "bytes": 1640,
+      "cases": {
+        "device": "not_run",
+        "native_match": "passed",
+        "native_parse": "passed",
+        "semantic_corpus": "not_run"
+      },
+      "category_id": "gaming",
+      "compiler_commit": "0f824381dc26e1f9c85c764da67755d4d059ed47",
+      "compiler_digest": "5253540deaf530a70136f49b6df373327573a1633cef9d8886f510b6a312e593",
+      "declared_versions": [
+        "v1.19.16"
+      ],
+      "format": "yaml",
+      "format_version": "1",
+      "rule_count": 61,
+      "sha256": "5991c8ae0ba0fe0367067b7b21693a944021300d440a10c07b3905a2543e4c42",
+      "source_refs": [
+        {
+          "commit": "9841dd80a8f23c0281e7c8f1d568037694b3b40c",
+          "source_id": "v2fly"
+        }
+      ],
+      "status": "passed",
+      "target_id": "mihomo",
+      "url": "rulesets/mihomo/gaming.yaml",
+      "validator": {
+        "kind": "native",
+        "name": "mihomo_domain_yaml",
+        "version": "v1.19.16"
+      }
+    },
+    {
+      "artifact_id": "gaming-sing-box-json",
+      "behavior": "domain",
+      "bytes": 2535,
+      "cases": {
+        "device": "not_run",
+        "native_match": "passed",
+        "native_parse": "passed",
+        "semantic_corpus": "not_run"
+      },
+      "category_id": "gaming",
+      "compiler_commit": "0f824381dc26e1f9c85c764da67755d4d059ed47",
+      "compiler_digest": "5253540deaf530a70136f49b6df373327573a1633cef9d8886f510b6a312e593",
+      "declared_versions": [
+        "1.13.0"
+      ],
+      "format": "json",
+      "format_version": "1",
+      "rule_count": 61,
+      "sha256": "4f07331df09acf10eed7985042576d730d72c3214fe0fdeade3a80cedef2811a",
+      "source_refs": [
+        {
+          "commit": "9841dd80a8f23c0281e7c8f1d568037694b3b40c",
+          "source_id": "v2fly"
+        }
+      ],
+      "source_schema_version": "4",
+      "status": "passed",
+      "target_id": "sing-box",
+      "url": "rulesets/sing-box/gaming.json",
+      "validator": {
+        "kind": "native",
+        "name": "sing-box",
+        "version": "1.13.0"
+      }
+    },
+    {
+      "artifact_id": "gaming-sing-box-srs",
+      "behavior": "domain",
+      "bytes": 816,
+      "cases": {
+        "device": "not_run",
+        "native_match": "passed",
+        "native_parse": "passed",
+        "semantic_corpus": "not_run"
+      },
+      "category_id": "gaming",
+      "compiler_commit": "0f824381dc26e1f9c85c764da67755d4d059ed47",
+      "compiler_digest": "5253540deaf530a70136f49b6df373327573a1633cef9d8886f510b6a312e593",
+      "declared_versions": [
+        "1.13.0"
+      ],
+      "format": "srs",
+      "format_version": "1",
+      "rule_count": 61,
+      "sha256": "7c6f04655a9d9dcf373958d17483dd2464f99d49e0b4f39a740ddae2d759eab7",
+      "source_refs": [
+        {
+          "commit": "9841dd80a8f23c0281e7c8f1d568037694b3b40c",
+          "source_id": "v2fly"
+        }
+      ],
+      "source_schema_version": "4",
+      "status": "passed",
+      "target_id": "sing-box",
+      "url": "rulesets/sing-box/gaming.srs",
+      "validator": {
+        "kind": "native",
+        "name": "sing-box",
+        "version": "1.13.0"
+      }
+    },
+    {
+      "artifact_id": "social-mihomo-mrs",
+      "behavior": "domain",
+      "bytes": 324,
+      "cases": {
+        "device": "not_run",
+        "native_match": "passed",
+        "native_parse": "passed",
+        "semantic_corpus": "not_run"
+      },
+      "category_id": "social",
+      "compiler_commit": "0f824381dc26e1f9c85c764da67755d4d059ed47",
+      "compiler_digest": "8e3466e4f0bf78df079eee59ef60d333a96c54462c9e16cd3ecb9b6c5b5f3151",
+      "declared_versions": [
+        "v1.19.16"
+      ],
+      "format": "mrs",
+      "format_version": "1",
+      "rule_count": 24,
+      "sha256": "b287eac1d2a97da62e17cffddf55e0296665a289a41fba774fdba7397e6ea3f7",
+      "source_refs": [
+        {
+          "commit": "9841dd80a8f23c0281e7c8f1d568037694b3b40c",
+          "source_id": "v2fly"
+        }
+      ],
+      "status": "passed",
+      "target_id": "mihomo",
+      "url": "rulesets/mihomo/social.mrs",
+      "validator": {
+        "kind": "native",
+        "name": "mihomo",
+        "version": "v1.19.16"
+      }
+    },
+    {
+      "artifact_id": "social-mihomo-txt",
+      "behavior": "domain",
+      "bytes": 658,
+      "cases": {
+        "device": "not_run",
+        "native_match": "passed",
+        "native_parse": "passed",
+        "semantic_corpus": "not_run"
+      },
+      "category_id": "social",
+      "compiler_commit": "0f824381dc26e1f9c85c764da67755d4d059ed47",
+      "compiler_digest": "8e3466e4f0bf78df079eee59ef60d333a96c54462c9e16cd3ecb9b6c5b5f3151",
+      "declared_versions": [
+        "v1.19.16"
+      ],
+      "format": "txt",
+      "format_version": "1",
+      "rule_count": 24,
+      "sha256": "3a8a69c29e77f91252470b03857d9c6e8e8fd038b8985e07330e8705a15866ef",
+      "source_refs": [
+        {
+          "commit": "9841dd80a8f23c0281e7c8f1d568037694b3b40c",
+          "source_id": "v2fly"
+        }
+      ],
+      "status": "passed",
+      "target_id": "mihomo",
+      "url": "rulesets/mihomo/social.txt",
+      "validator": {
+        "kind": "matcher",
+        "name": "classical_text",
+        "version": ""
+      }
+    },
+    {
+      "artifact_id": "social-mihomo-yaml",
+      "behavior": "domain",
+      "bytes": 475,
+      "cases": {
+        "device": "not_run",
+        "native_match": "passed",
+        "native_parse": "passed",
+        "semantic_corpus": "not_run"
+      },
+      "category_id": "social",
+      "compiler_commit": "0f824381dc26e1f9c85c764da67755d4d059ed47",
+      "compiler_digest": "8e3466e4f0bf78df079eee59ef60d333a96c54462c9e16cd3ecb9b6c5b5f3151",
+      "declared_versions": [
+        "v1.19.16"
+      ],
+      "format": "yaml",
+      "format_version": "1",
+      "rule_count": 24,
+      "sha256": "138f92695f23ee8b7e9e6a2366bc0a9479806b723173475264c782f413402c6c",
+      "source_refs": [
+        {
+          "commit": "9841dd80a8f23c0281e7c8f1d568037694b3b40c",
+          "source_id": "v2fly"
+        }
+      ],
+      "status": "passed",
+      "target_id": "mihomo",
+      "url": "rulesets/mihomo/social.yaml",
+      "validator": {
+        "kind": "native",
+        "name": "mihomo_domain_yaml",
+        "version": "v1.19.16"
+      }
+    },
+    {
+      "artifact_id": "social-sing-box-json",
+      "behavior": "domain",
+      "bytes": 873,
+      "cases": {
+        "device": "not_run",
+        "native_match": "passed",
+        "native_parse": "passed",
+        "semantic_corpus": "not_run"
+      },
+      "category_id": "social",
+      "compiler_commit": "0f824381dc26e1f9c85c764da67755d4d059ed47",
+      "compiler_digest": "8e3466e4f0bf78df079eee59ef60d333a96c54462c9e16cd3ecb9b6c5b5f3151",
+      "declared_versions": [
+        "1.13.0"
+      ],
+      "format": "json",
+      "format_version": "1",
+      "rule_count": 24,
+      "sha256": "590cc2fa01f023be2ab629174b52ace452fee6a1dd91d06b980f644a5c0c2c9c",
+      "source_refs": [
+        {
+          "commit": "9841dd80a8f23c0281e7c8f1d568037694b3b40c",
+          "source_id": "v2fly"
+        }
+      ],
+      "source_schema_version": "4",
+      "status": "passed",
+      "target_id": "sing-box",
+      "url": "rulesets/sing-box/social.json",
+      "validator": {
+        "kind": "native",
+        "name": "sing-box",
+        "version": "1.13.0"
+      }
+    },
+    {
+      "artifact_id": "social-sing-box-srs",
+      "behavior": "domain",
+      "bytes": 316,
+      "cases": {
+        "device": "not_run",
+        "native_match": "passed",
+        "native_parse": "passed",
+        "semantic_corpus": "not_run"
+      },
+      "category_id": "social",
+      "compiler_commit": "0f824381dc26e1f9c85c764da67755d4d059ed47",
+      "compiler_digest": "8e3466e4f0bf78df079eee59ef60d333a96c54462c9e16cd3ecb9b6c5b5f3151",
+      "declared_versions": [
+        "1.13.0"
+      ],
+      "format": "srs",
+      "format_version": "1",
+      "rule_count": 24,
+      "sha256": "a7eecc9a0f025705d4d0fe481ae030c07c6a1ad752d77663495fad8084b660a5",
+      "source_refs": [
+        {
+          "commit": "9841dd80a8f23c0281e7c8f1d568037694b3b40c",
+          "source_id": "v2fly"
+        }
+      ],
+      "source_schema_version": "4",
+      "status": "passed",
+      "target_id": "sing-box",
+      "url": "rulesets/sing-box/social.srs",
+      "validator": {
+        "kind": "native",
+        "name": "sing-box",
+        "version": "1.13.0"
+      }
+    },
+    {
+      "artifact_id": "streaming-mihomo-mrs",
+      "behavior": "domain",
+      "bytes": 1366,
+      "cases": {
+        "device": "not_run",
+        "native_match": "passed",
+        "native_parse": "passed",
+        "semantic_corpus": "not_run"
+      },
+      "category_id": "streaming",
+      "compiler_commit": "0f824381dc26e1f9c85c764da67755d4d059ed47",
+      "compiler_digest": "b22e98f84068c10b80bdcff635055b7dbbe31a4a7e5e3bb5a165668b631aad31",
+      "declared_versions": [
+        "v1.19.16"
+      ],
+      "format": "mrs",
+      "format_version": "1",
+      "rule_count": 178,
+      "sha256": "e212b2ce9f39b30f4e2ab57da9ed0937673606bc56bb46e5d55ad7dd9af00aef",
+      "source_refs": [
+        {
+          "commit": "9841dd80a8f23c0281e7c8f1d568037694b3b40c",
+          "source_id": "v2fly"
+        }
+      ],
+      "status": "passed",
+      "target_id": "mihomo",
+      "url": "rulesets/mihomo/streaming.mrs",
+      "validator": {
+        "kind": "native",
+        "name": "mihomo",
+        "version": "v1.19.16"
+      }
+    },
+    {
+      "artifact_id": "streaming-mihomo-txt",
+      "behavior": "domain",
+      "bytes": 4875,
+      "cases": {
+        "device": "not_run",
+        "native_match": "passed",
+        "native_parse": "passed",
+        "semantic_corpus": "not_run"
+      },
+      "category_id": "streaming",
+      "compiler_commit": "0f824381dc26e1f9c85c764da67755d4d059ed47",
+      "compiler_digest": "b22e98f84068c10b80bdcff635055b7dbbe31a4a7e5e3bb5a165668b631aad31",
+      "declared_versions": [
+        "v1.19.16"
+      ],
+      "format": "txt",
+      "format_version": "1",
+      "rule_count": 178,
+      "sha256": "b1b22969700b54f84e8c4717cbae5b29bf601990fc4286424fc11b57099abcb6",
+      "source_refs": [
+        {
+          "commit": "9841dd80a8f23c0281e7c8f1d568037694b3b40c",
+          "source_id": "v2fly"
+        }
+      ],
+      "status": "passed",
+      "target_id": "mihomo",
+      "url": "rulesets/mihomo/streaming.txt",
+      "validator": {
+        "kind": "matcher",
+        "name": "classical_text",
+        "version": ""
+      }
+    },
+    {
+      "artifact_id": "streaming-mihomo-yaml",
+      "behavior": "domain",
+      "bytes": 3465,
+      "cases": {
+        "device": "not_run",
+        "native_match": "passed",
+        "native_parse": "passed",
+        "semantic_corpus": "not_run"
+      },
+      "category_id": "streaming",
+      "compiler_commit": "0f824381dc26e1f9c85c764da67755d4d059ed47",
+      "compiler_digest": "b22e98f84068c10b80bdcff635055b7dbbe31a4a7e5e3bb5a165668b631aad31",
+      "declared_versions": [
+        "v1.19.16"
+      ],
+      "format": "yaml",
+      "format_version": "1",
+      "rule_count": 178,
+      "sha256": "a78dcfd2130b788d37d0a9f4e383e9ee6d735e75a1ea5a53834969264cd048d4",
+      "source_refs": [
+        {
+          "commit": "9841dd80a8f23c0281e7c8f1d568037694b3b40c",
+          "source_id": "v2fly"
+        }
+      ],
+      "status": "passed",
+      "target_id": "mihomo",
+      "url": "rulesets/mihomo/streaming.yaml",
+      "validator": {
+        "kind": "native",
+        "name": "mihomo_domain_yaml",
+        "version": "v1.19.16"
+      }
+    },
+    {
+      "artifact_id": "streaming-sing-box-json",
+      "behavior": "domain",
+      "bytes": 6322,
+      "cases": {
+        "device": "not_run",
+        "native_match": "passed",
+        "native_parse": "passed",
+        "semantic_corpus": "not_run"
+      },
+      "category_id": "streaming",
+      "compiler_commit": "0f824381dc26e1f9c85c764da67755d4d059ed47",
+      "compiler_digest": "b22e98f84068c10b80bdcff635055b7dbbe31a4a7e5e3bb5a165668b631aad31",
+      "declared_versions": [
+        "1.13.0"
+      ],
+      "format": "json",
+      "format_version": "1",
+      "rule_count": 178,
+      "sha256": "ff03675c6dd91e1726410116921e7e7624cdb9dbaed8614b500452dbe27f20f7",
+      "source_refs": [
+        {
+          "commit": "9841dd80a8f23c0281e7c8f1d568037694b3b40c",
+          "source_id": "v2fly"
+        }
+      ],
+      "source_schema_version": "4",
+      "status": "passed",
+      "target_id": "sing-box",
+      "url": "rulesets/sing-box/streaming.json",
+      "validator": {
+        "kind": "native",
+        "name": "sing-box",
+        "version": "1.13.0"
+      }
+    },
+    {
+      "artifact_id": "streaming-sing-box-srs",
+      "behavior": "domain",
+      "bytes": 781,
+      "cases": {
+        "device": "not_run",
+        "native_match": "passed",
+        "native_parse": "passed",
+        "semantic_corpus": "not_run"
+      },
+      "category_id": "streaming",
+      "compiler_commit": "0f824381dc26e1f9c85c764da67755d4d059ed47",
+      "compiler_digest": "b22e98f84068c10b80bdcff635055b7dbbe31a4a7e5e3bb5a165668b631aad31",
+      "declared_versions": [
+        "1.13.0"
+      ],
+      "format": "srs",
+      "format_version": "1",
+      "rule_count": 178,
+      "sha256": "2aa426635d71a4d6e83c91d2c6360ef534af59aa8dba313bab7a0ac627089db4",
+      "source_refs": [
+        {
+          "commit": "9841dd80a8f23c0281e7c8f1d568037694b3b40c",
+          "source_id": "v2fly"
+        }
+      ],
+      "source_schema_version": "4",
+      "status": "passed",
+      "target_id": "sing-box",
+      "url": "rulesets/sing-box/streaming.srs",
+      "validator": {
+        "kind": "native",
+        "name": "sing-box",
+        "version": "1.13.0"
+      }
+    }
+  ],
+  "build_fingerprint": "c0948e67275a9588d75099225106008bbc100cafc26b6fd3093a27187fa9c561",
+  "channel": {
+    "generation": 1,
+    "name": "stable",
+    "previous_release": ""
+  },
+  "cohort": {
+    "categories_failed": 1,
+    "categories_required": 6,
+    "categories_succeeded": 5,
+    "complete": false
+  },
+  "compiler_commit": "0f824381dc26e1f9c85c764da67755d4d059ed47",
+  "created_at": "2026-12-12T15:34:53Z",
+  "data_source": {
+    "commit": "9841dd80a8f23c0281e7c8f1d568037694b3b40c",
+    "license": "MIT",
+    "license_file": "licenses/v2fly-domain-list-community-MIT.txt",
+    "license_notice": "Officina source licence (Apache-2.0) does not extend to upstream rule data.",
+    "repository": "https://github.com/v2fly/domain-list-community",
+    "snapshot_id": "v2fly-9841dd80a8f2",
+    "source_id": "v2fly"
+  },
+  "diagnostics": [
+    {
+      "category_id": "excluded-regression",
+      "exclude_reason": "SOURCE_PREDICATE_UNSUPPORTED",
+      "upstream_list": "data/javdb"
+    }
+  ],
+  "licenses": [
+    {
+      "applies_to": "v2fly/domain-list-community data",
+      "spdx": "MIT"
+    }
+  ],
+  "release_id": "realdata-v2fly-9841dd80",
+  "toolchain": {
+    "go_version": "go1.26.8",
+    "mihomo_sha256": "aad3be75f54fd5dd4a4a0b889b7efa0822b1702215553bc7eb9fc230cde0e3a1",
+    "mihomo_version": "v1.19.16",
+    "ordo_version": "wp-06-rc-2026-12",
+    "sing_box_sha256": "f20a31d8c6071cf6fd88f568a359295422a4469831b733efe82cb69859ec336d",
+    "sing_box_version": "1.13.0"
+  }
+}
